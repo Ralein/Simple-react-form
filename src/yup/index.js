@@ -1,7 +1,7 @@
 
 import * as Yup from 'yup';
 import yupPassword from 'yup-password';
-yupPassword(Yup); // extend yup
+yupPassword(Yup); // extend yup verify
 
 export const validationSchema = Yup.object({
     username: Yup.string().min(3).required("Please enter valid username"),
